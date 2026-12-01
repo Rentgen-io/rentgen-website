@@ -28,13 +28,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/Apigee-and-Rentgen-managing-API-traffic-is-not-same-as-testing-API-behavior.html#article",
+  "url": "https://rentgen.io/api-stories/Apigee-and-Rentgen-managing-API-traffic-is-not-same-as-testing-API-behavior.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/Apigee-and-Rentgen-managing-API-traffic-is-not-same-as-testing-API-behavior.html",
+  "headline": "Apigee and Rentgen — managing API traffic is not the same as testing API behavior",
+  "description": "Compare API gateway management with endpoint behavior testing. Learn where Apigee and Rentgen fit in the API delivery workflow.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/rentgen-import-curl-generate-and-run.gif",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -68,7 +96,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen generating API tests from a cURL request" />
+          <img width="100%" src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen generating API tests from a cURL request" decoding="async" loading="lazy" />
           <figcaption>Apigee manages API access and traffic. Rentgen tests how the backend behaves under messy input.</figcaption>
         </figure>
 
@@ -156,7 +184,15 @@
           Apigee helps control how APIs are exposed. Rentgen helps reveal how APIs behave. Same API lifecycle, different layer, different job.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="Swagger-and-Rentgen-what-your-API-promises-vs-how-it-actually-behaves.html">Swagger vs Rentgen: API Contracts and Actual Behavior</a></li>
+            <li><a class="case-link" href="Apigee-and-Rentgen-managing-API-traffic-is-not-same-as-testing-API-behavior.html">Apigee vs Rentgen: API Management and Behavior Testing</a></li>
+          </ul>
+        </nav>
+      </article>
   </main>
 
   <footer class="site-footer">

@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/404-not-found-handling.html#article",
+  "url": "https://rentgen.io/api-stories/404-not-found-handling.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/404-not-found-handling.html",
+  "headline": "404 Not Found Handling — when your API pretends missing endpoints exist",
+  "description": "See how Rentgen checks nonexistent API routes and why unexpected status codes can hide routing problems and complicate debugging.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/404-not-found-handling.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -86,7 +114,7 @@
         </ul>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/404-not-found-handling.png" alt="404 Not Found handling test showing incorrect 200 OK response" />
+          <img width="100%" src="../assets/api-stories/404-not-found-handling.png" alt="404 Not Found handling test showing incorrect 200 OK response" decoding="async" loading="lazy" />
           <figcaption>Rentgen appends a non-existent path and expects a clear 404 response</figcaption>
         </figure>
 
@@ -269,7 +297,15 @@
           than pretending everything is OK.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="unsupported-http-method-handling.html">API Unsupported HTTP Methods: Status Code Checks</a></li>
+            <li><a class="case-link" href="options-method-handling.html">API OPTIONS Method Handling with Rentgen</a></li>
+          </ul>
+        </nav>
+      </article>
 
 
   </main>

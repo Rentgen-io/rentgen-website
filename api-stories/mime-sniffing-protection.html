@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/mime-sniffing-protection.html#article",
+  "url": "https://rentgen.io/api-stories/mime-sniffing-protection.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/mime-sniffing-protection.html",
+  "headline": "MIME Sniffing Protection — when the browser decides what your API really is",
+  "description": "Learn how Rentgen checks X-Content-Type-Options: nosniff and why response content types and browser interpretation matter for API safety.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/mime-nosniff-header.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -85,7 +113,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/mime-nosniff-header.png" alt="X-Content-Type-Options nosniff header" />
+          <img width="100%" src="../assets/api-stories/mime-nosniff-header.png" alt="X-Content-Type-Options nosniff header" decoding="async" loading="lazy" />
           <figcaption>Rentgen checks for X-Content-Type-Options: nosniff</figcaption>
         </figure>
 
@@ -119,7 +147,15 @@
           Rentgen fails this check so it becomes a default habit — not a future incident footnote.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="clickjacking-protection.html">Clickjacking Headers: API Context and Rentgen Checks</a></li>
+            <li><a class="case-link" href="server-header-does-not-expose-version.html">API Server Header Checks: Avoid Version Disclosure</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

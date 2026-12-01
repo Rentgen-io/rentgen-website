@@ -52,13 +52,41 @@
     />
 
     <link rel="stylesheet" href="../styles.css" />
+      <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/hsts-strict-transport-security.html#article",
+  "url": "https://rentgen.io/api-stories/hsts-strict-transport-security.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/hsts-strict-transport-security.html",
+  "headline": "HSTS (Strict-Transport-Security) — the header that prevents silent HTTP downgrade",
+  "description": "Learn what Strict-Transport-Security does, how Rentgen checks the HSTS response header, and why a missing header is reported as a warning.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/hsts-header.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
   </head>
 
   <body>
     <header class="site-header">
       <div class="container header-inner">
         <a href="https://rentgen.io/#top" class="brand">
-          <img src="../assets/rentgen-logo.png" class="brand-logo" />
+          <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
           <span class="brand-name">Rentgen</span>
         </a>
         <button class="nav-toggle" aria-label="Toggle navigation">
@@ -123,7 +151,7 @@
             <img
               width="100%"
               src="../assets/api-stories/hsts-header.png"
-              alt="HSTS Strict-Transport-Security header check"
+              alt="HSTS Strict-Transport-Security header check" decoding="async" loading="lazy"
             />
             <figcaption>
               Rentgen checking for Strict-Transport-Security on HTTPS endpoints
@@ -198,6 +226,14 @@
             deliberate choice.
           </p>
         </div>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="mime-sniffing-protection.html">API MIME Sniffing Protection: The nosniff Header</a></li>
+            <li><a class="case-link" href="clickjacking-protection.html">Clickjacking Headers: API Context and Rentgen Checks</a></li>
+          </ul>
+        </nav>
       </article>
     </main>
 

@@ -28,13 +28,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/Swagger-and-Rentgen-what-your-API-promises-vs-how-it-actually-behaves.html#article",
+  "url": "https://rentgen.io/api-stories/Swagger-and-Rentgen-what-your-API-promises-vs-how-it-actually-behaves.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/Swagger-and-Rentgen-what-your-API-promises-vs-how-it-actually-behaves.html",
+  "headline": "Swagger and Rentgen — what your API promises vs how it actually behaves",
+  "description": "See how Swagger API specifications and Rentgen behavior checks complement each other when actual responses differ from the documented contract.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/rentgen-import-curl-generate-and-run.gif",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -68,7 +96,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen generating API tests from a cURL request" />
+          <img width="100%" src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen generating API tests from a cURL request" decoding="async" loading="lazy" />
           <figcaption>Swagger defines the contract. Rentgen checks how the implementation survives reality.</figcaption>
         </figure>
 
@@ -152,7 +180,15 @@
           Swagger tells you what your API promises. Rentgen shows you how easily that promise breaks under real input. Same API, different perspective, both necessary.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="Apigee-and-Rentgen-managing-API-traffic-is-not-same-as-testing-API-behavior.html">Apigee vs Rentgen: API Management and Behavior Testing</a></li>
+            <li><a class="case-link" href="Swagger-and-Rentgen-what-your-API-promises-vs-how-it-actually-behaves.html">Swagger vs Rentgen: API Contracts and Actual Behavior</a></li>
+          </ul>
+        </nav>
+      </article>
   </main>
 
   <footer class="site-footer">

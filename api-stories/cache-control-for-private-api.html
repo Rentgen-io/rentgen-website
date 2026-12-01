@@ -52,13 +52,41 @@
     />
 
     <link rel="stylesheet" href="../styles.css" />
+      <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/cache-control-for-private-api.html#article",
+  "url": "https://rentgen.io/api-stories/cache-control-for-private-api.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/cache-control-for-private-api.html",
+  "headline": "Cache-Control for Private API — preventing “ghost data” in caches",
+  "description": "Explore Cache-Control checks for private API responses, the risk of sensitive data remaining in caches, and how Rentgen reports missing controls.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/cache-control-private-api.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
   </head>
 
   <body>
     <header class="site-header">
       <div class="container header-inner">
         <a href="https://rentgen.io/#top" class="brand">
-          <img src="../assets/rentgen-logo.png" class="brand-logo" />
+          <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
           <span class="brand-name">Rentgen</span>
         </a>
         <button class="nav-toggle" aria-label="Toggle navigation">
@@ -126,7 +154,7 @@
             <img
               width="100%"
               src="../assets/api-stories/cache-control-private-api.png"
-              alt="Cache-Control for Private API in Rentgen"
+              alt="Cache-Control for Private API in Rentgen" decoding="async" loading="lazy"
             />
             <figcaption>
               Rentgen verifies that private API responses are not cacheable
@@ -252,6 +280,14 @@
             behind where it doesn’t belong.
           </p>
         </div>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="hsts-strict-transport-security.html">HSTS Header Testing for APIs</a></li>
+            <li><a class="case-link" href="mime-sniffing-protection.html">API MIME Sniffing Protection: The nosniff Header</a></li>
+          </ul>
+        </nav>
       </article>
     </main>
 

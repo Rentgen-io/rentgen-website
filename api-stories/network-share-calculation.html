@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/network-share-calculation.html#article",
+  "url": "https://rentgen.io/api-stories/network-share-calculation.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/network-share-calculation.html",
+  "headline": "Network Share Calculation — when “slow API” is actually just distance",
+  "description": "Learn how Rentgen estimates the network share of response time to help separate connection distance from backend processing delays.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/ping-latency.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -84,7 +112,7 @@
         <h2>What was tested</h2>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/ping-latency.png" alt="Missing Authorization Cookie Token test in Rentgen" />
+          <img width="100%" src="../assets/api-stories/ping-latency.png" alt="Missing Authorization Cookie Token test in Rentgen" decoding="async" loading="lazy" />
           <figcaption>If the network share crosses the thresholds, treat it as a signal to inspect the environment, not the application</figcaption>
         </figure>
 
@@ -180,7 +208,15 @@
           It’s a small metric, but it prevents a lot of expensive, pointless work.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="ping-latency.html">API Ping Latency: Context for Performance Results</a></li>
+            <li><a class="case-link" href="load-test.html">Built-in API Load Checks with Rentgen</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

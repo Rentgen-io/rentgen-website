@@ -28,13 +28,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/Tusk-Drift-and-Rentgen-replaying-real-traffic-vs-breaking-one-request-early.html#article",
+  "url": "https://rentgen.io/api-stories/Tusk-Drift-and-Rentgen-replaying-real-traffic-vs-breaking-one-request-early.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/Tusk-Drift-and-Rentgen-replaying-real-traffic-vs-breaking-one-request-early.html",
+  "headline": "Tusk Drift and Rentgen — replaying real traffic vs breaking one request early",
+  "description": "Compare replaying recorded API traffic with Tusk Drift and testing variations of one working request with Rentgen before traffic is available.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/rentgen-import-curl-generate-and-run.gif",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -72,7 +100,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen generating API tests from a cURL request" />
+          <img width="100%" src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen generating API tests from a cURL request" decoding="async" loading="lazy" />
           <figcaption>Tusk Drift replays real traffic to catch regressions. Rentgen mutates one request to expose fragile API behavior early.</figcaption>
         </figure>
 
@@ -160,7 +188,15 @@
           Tusk Drift turns real traffic into regression protection. Rentgen turns one request into early behavioral discovery. Same API lifecycle, different timing, different job.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="rest-clients-vs-api-testing.html">REST Clients vs API Testing: Requests and Coverage</a></li>
+            <li><a class="case-link" href="automation-before-automation.html">Automation Before Automation: Early API Behavior Checks</a></li>
+          </ul>
+        </nav>
+      </article>
   </main>
 
   <footer class="site-footer">

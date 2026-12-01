@@ -28,13 +28,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/rentgen-vs-apidog-not-competitors-different-moments.html#article",
+  "url": "https://rentgen.io/api-stories/rentgen-vs-apidog-not-competitors-different-moments.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/rentgen-vs-apidog-not-competitors-different-moments.html",
+  "headline": "Rentgen vs Apidog — not competitors, different moments",
+  "description": "Compare API design and testing workflows in Apidog with Rentgen’s early behavior checks from a working request. Learn where each tool fits.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/rentgen-import-curl-generate-and-run.gif",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -62,12 +90,12 @@
 
       <div class="article-content">
         <p>
-          People often try to compare Rentgen with tools like Apidog. On paper it sounds logical — both are related to APIs. 
+          People often try to compare Rentgen with tools like Apidog. On paper it sounds logical — both are related to APIs.
           But in practice, they solve completely different problems.
         </p>
 
         <p>
-          Apidog is a full API development platform. You design APIs, mock them, document them, collaborate with your team, 
+          Apidog is a full API development platform. You design APIs, mock them, document them, collaborate with your team,
           write assertions, and integrate everything into CI/CD. It’s a system you live in when building and maintaining APIs.
         </p>
 
@@ -76,25 +104,25 @@
         </p>
 
         <figure>
-          <img width=100% src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen flow: cURL in, tests out" />
+          <img width=100% src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen flow: cURL in, tests out" decoding="async" loading="lazy" />
           <figcaption>One request in. Reality instead of assumptions.</figcaption>
         </figure>
 
         <h2>The moment everyone skips</h2>
 
         <p>
-          There is a specific moment in API development that almost nobody talks about. A developer writes an endpoint, 
-          sends a request, gets a response, and moves on. Maybe they check for 200 OK, maybe they look at the response body. 
+          There is a specific moment in API development that almost nobody talks about. A developer writes an endpoint,
+          sends a request, gets a response, and moves on. Maybe they check for 200 OK, maybe they look at the response body.
           And then comes the classic line: “I tested it. It works.”
         </p>
 
         <p>
-          That’s where most problems are already hiding. Not because someone did something wrong, but because only the expected 
+          That’s where most problems are already hiding. Not because someone did something wrong, but because only the expected
           scenario was tested. Everything else is still unknown.
         </p>
 
         <p>
-          Tools like Apidog come in after that — to formalize behavior, add structure, build proper test suites. But the initial 
+          Tools like Apidog come in after that — to formalize behavior, add structure, build proper test suites. But the initial
           assumption is already baked into the system.
         </p>
 
@@ -105,8 +133,8 @@
         <h2>What Rentgen actually does</h2>
 
         <p>
-          Instead of writing tests, you take a real request — the same cURL you would paste into any API tool — and run it through Rentgen. 
-          It expands that single request into a wide range of variations that reflect real-world usage: invalid inputs, boundary values, 
+          Instead of writing tests, you take a real request — the same cURL you would paste into any API tool — and run it through Rentgen.
+          It expands that single request into a wide range of variations that reflect real-world usage: invalid inputs, boundary values,
           malformed payloads, and unexpected combinations.
         </p>
 
@@ -117,8 +145,8 @@
         <h2>Where the difference shows</h2>
 
         <p>
-          This is where the gap becomes obvious. Instead of discovering new features, you start seeing the same patterns over and over: 
-          inconsistent status codes, unexpected 500 errors, validation happening too late, inputs that should fail but pass, 
+          This is where the gap becomes obvious. Instead of discovering new features, you start seeing the same patterns over and over:
+          inconsistent status codes, unexpected 500 errors, validation happening too late, inputs that should fail but pass,
           or payloads that break things entirely.
         </p>
 
@@ -127,8 +155,8 @@
         </p>
 
         <p>
-          We’ve seen this repeatedly across real-world APIs — including large, production systems. The interesting part is that many 
-          of these issues are not caught by traditional automation because automation usually reinforces expected behavior instead 
+          We’ve seen this repeatedly across real-world APIs — including large, production systems. The interesting part is that many
+          of these issues are not caught by traditional automation because automation usually reinforces expected behavior instead
           of challenging it.
         </p>
 
@@ -167,11 +195,19 @@
         </p>
 
         <p>
-          That’s the gap Rentgen is built for — not to replace existing tools, but to make sure that when you say “it works”, 
+          That’s the gap Rentgen is built for — not to replace existing tools, but to make sure that when you say “it works”,
           you actually know what that means.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="Bruno-vs-Rentgen-same-cURL-different-job.html">Bruno vs Rentgen: API Requests and Generated Tests</a></li>
+            <li><a class="case-link" href="HTTPie-and-Rentgen-first-talk-to-the-API-then-make-it-uncomfortable.html">HTTPie vs Rentgen: From API Requests to Edge Cases</a></li>
+          </ul>
+        </nav>
+      </article>
   </main>
 
   <footer class="site-footer">

@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/amazon-profile-update-api-testing-case-study.html#article",
+  "url": "https://rentgen.io/api-stories/amazon-profile-update-api-testing-case-study.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/amazon-profile-update-api-testing-case-study.html",
+  "headline": "A Simple Amazon API Endpoint That Fails Basic Contract Expectations",
+  "description": "Read a Rentgen investigation of an Amazon profile-update endpoint, including authorization responses, HTML errors, and oversized payload handling.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/amazon-security-tests.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -94,7 +122,7 @@
       </p>
 
       <figure>
-          <img width="100%" src="../assets/api-stories/amazon-security-tests.png" alt="Amazon Security Tests" />
+          <img width="100%" src="../assets/api-stories/amazon-security-tests.png" alt="Amazon Security Tests" decoding="async" loading="lazy" />
           <figcaption>The findings below are not security exploits. They are structural API hygiene signals.</figcaption>
       </figure>
 
@@ -223,7 +251,7 @@
       <h2>Rentgen certificate result</h2>
 
       <figure>
-          <img width="100%" src="../assets/api-stories/amazon-rentgen-score.png" alt="Amazon Rentgen Certificate score" />
+          <img width="100%" src="../assets/api-stories/amazon-rentgen-score.png" alt="Amazon Rentgen Certificate score" decoding="async" loading="lazy" />
           <figcaption>Amazon Rentgen Certificate Score.</figcaption>
       </figure>
 
@@ -259,7 +287,15 @@
         Automation before automation.
       </p>
     </div>
-  </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="jira-api-testing-with-rentgen.html">Jira API Case Study: Validation and HTTP Behavior</a></li>
+            <li><a class="case-link" href="protonpass-api-under-rentgen.html">Proton Pass API Case Study: Protocol and Payload Checks</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

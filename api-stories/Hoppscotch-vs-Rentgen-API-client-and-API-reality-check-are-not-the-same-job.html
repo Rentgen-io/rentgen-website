@@ -28,13 +28,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/Hoppscotch-vs-Rentgen-API-client-and-API-reality-check-are-not-the-same-job.html#article",
+  "url": "https://rentgen.io/api-stories/Hoppscotch-vs-Rentgen-API-client-and-API-reality-check-are-not-the-same-job.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/Hoppscotch-vs-Rentgen-API-client-and-API-reality-check-are-not-the-same-job.html",
+  "headline": "Hoppscotch vs Rentgen — API client and API reality check are not the same job",
+  "description": "Compare managing API requests in Hoppscotch with generating input variations in Rentgen. See how both tools fit into an API testing workflow.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/rentgen-import-curl-generate-and-run.gif",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -72,7 +100,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen generating API tests from a cURL request" />
+          <img width="100%" src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen generating API tests from a cURL request" decoding="async" loading="lazy" />
           <figcaption>Hoppscotch helps you work with a request. Rentgen asks what that request did not prove.</figcaption>
         </figure>
 
@@ -156,7 +184,15 @@
           Hoppscotch helps you ask the API a question. Rentgen helps you find out how badly the API behaves when the question is slightly wrong. Same request. Different phase. Different job.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="Insomnia-vs-Rentgen-powerful-API-platform-vs-raw-API-reality.html">Insomnia vs Rentgen: API Workflows and Input Testing</a></li>
+            <li><a class="case-link" href="Thunder-Client-and-Rentgen-testing-inside-editor-reality-checking-outside-happy-path.html">Thunder Client vs Rentgen: Beyond a Working API Request</a></li>
+          </ul>
+        </nav>
+      </article>
   </main>
 
   <footer class="site-footer">

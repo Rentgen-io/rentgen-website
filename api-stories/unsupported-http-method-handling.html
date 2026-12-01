@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/unsupported-http-method-handling.html#article",
+  "url": "https://rentgen.io/api-stories/unsupported-http-method-handling.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/unsupported-http-method-handling.html",
+  "headline": "Unsupported HTTP Method Handling — when the API lies to you",
+  "description": "Learn how Rentgen tests unsupported HTTP methods and investigates confusing error responses that can send developers toward the wrong diagnosis.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/unsupported-http-method-handling.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -86,7 +114,7 @@
         </ul>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/unsupported-http-method-handling.png" alt="Unsupported HTTP Method Handling in Rentgen" />
+          <img width="100%" src="../assets/api-stories/unsupported-http-method-handling.png" alt="Unsupported HTTP Method Handling in Rentgen" decoding="async" loading="lazy" />
           <figcaption>Rentgen verifies correct behavior for unsupported HTTP methods</figcaption>
         </figure>
 
@@ -227,7 +255,15 @@
           which is usually the most expensive thing you have.
         </p>
       </div>
-</article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="options-method-handling.html">API OPTIONS Method Handling with Rentgen</a></li>
+            <li><a class="case-link" href="uppercase-domain-handling.html">API Uppercase Domain Handling with Rentgen</a></li>
+          </ul>
+        </nav>
+      </article>
 
 
   </main>

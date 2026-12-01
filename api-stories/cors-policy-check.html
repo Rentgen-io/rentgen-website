@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/cors-policy-check.html#article",
+  "url": "https://rentgen.io/api-stories/cors-policy-check.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/cors-policy-check.html",
+  "headline": "CORS Policy Check — knowing who is allowed to call your API",
+  "description": "Learn how Rentgen reports API CORS headers and why allowed origins must be interpreted differently for public APIs and private endpoints.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/cors-policy-check.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -83,7 +111,7 @@
         </ul>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/cors-policy-check.png" alt="CORS policy check showing restricted and open origins in API responses" />
+          <img width="100%" src="../assets/api-stories/cors-policy-check.png" alt="CORS policy check showing restricted and open origins in API responses" decoding="async" loading="lazy" />
           <figcaption>Rentgen identifies whether an API is restricted by origin or publicly accessible</figcaption>
         </figure>
 
@@ -228,7 +256,15 @@
           because understanding your intent matters more than blindly passing a test.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="cache-control-for-private-api.html">Cache-Control Testing for Private APIs</a></li>
+            <li><a class="case-link" href="hsts-strict-transport-security.html">HSTS Header Testing for APIs</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

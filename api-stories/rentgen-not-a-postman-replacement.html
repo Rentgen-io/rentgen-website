@@ -28,13 +28,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/rentgen-not-a-postman-replacement.html#article",
+  "url": "https://rentgen.io/api-stories/rentgen-not-a-postman-replacement.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/rentgen-not-a-postman-replacement.html",
+  "headline": "Rentgen is not a Postman replacement — it fills the gap Postman never tried to fill",
+  "description": "Understand how Rentgen complements Postman by expanding one working request into API input checks before a maintained automation suite exists.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/rentgen-import-curl-generate-and-run.gif",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -73,7 +101,7 @@
         </p>
 
         <figure>
-          <img width=100% src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen flow: cURL in, tests out" />
+          <img width=100% src="../assets/api-stories/rentgen-import-curl-generate-and-run.gif" alt="Rentgen flow: cURL in, tests out" decoding="async" loading="lazy" />
           <figcaption>One cURL in. Hundreds of tests out. No ceremony.</figcaption>
         </figure>
 
@@ -153,7 +181,7 @@
         </p>
 
         <figure>
-          <img width=60% src="../assets/api-stories/rentgen-no-test-runner-just-press-play.gif" alt="Rentgen flow: Test runned without ceremony" />
+          <img width=60% src="../assets/api-stories/rentgen-no-test-runner-just-press-play.gif" alt="Rentgen flow: Test runned without ceremony" decoding="async" loading="lazy" />
           <figcaption>No test runners. No setup rituals. No ceremony.</figcaption>
         </figure>
 
@@ -170,7 +198,7 @@
         </p>
 
         <figure>
-          <img width=60% src="../assets/api-stories/rentgen-environments-support-without-ceremony.gif" alt="Rentgen flow: cURL in, tests out" />
+          <img width=60% src="../assets/api-stories/rentgen-environments-support-without-ceremony.gif" alt="Rentgen flow: cURL in, tests out" decoding="async" loading="lazy" />
           <figcaption>Rentgen supports environments without ceremony.</figcaption>
         </figure>
 
@@ -218,7 +246,15 @@
           And production doesn’t care about your happy path.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="rest-clients-vs-api-testing.html">REST Clients vs API Testing: Requests and Coverage</a></li>
+            <li><a class="case-link" href="automation-before-automation.html">Automation Before Automation: Early API Behavior Checks</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

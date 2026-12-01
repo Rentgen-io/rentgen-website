@@ -52,13 +52,41 @@
     />
 
     <link rel="stylesheet" href="../styles.css" />
+      <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/server-header-does-not-expose-version.html#article",
+  "url": "https://rentgen.io/api-stories/server-header-does-not-expose-version.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/server-header-does-not-expose-version.html",
+  "headline": "Server Header Does Not Expose Version",
+  "description": "Learn how Rentgen checks Server headers for exposed version details and why reducing unnecessary technology disclosure can help limit reconnaissance.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/ No-Sensitive-Server-Headers.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
   </head>
 
   <body>
     <header class="site-header">
       <div class="container header-inner">
         <a href="https://rentgen.io/#top" class="brand">
-          <img src="../assets/rentgen-logo.png" class="brand-logo" />
+          <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
           <span class="brand-name">Rentgen</span>
         </a>
         <button class="nav-toggle" aria-label="Toggle navigation">
@@ -125,7 +153,7 @@
             <img
               width="100%"
               src="../assets/api-stories/ No-Sensitive-Server-Headers.jpg"
-              alt="Rentgen flow: cURL in, tests out"
+              alt="Rentgen flow: cURL in, tests out" decoding="async" loading="lazy"
             />
             <figcaption>Server Header Does Not Expose Version</figcaption>
           </figure>
@@ -284,6 +312,14 @@
             report.
           </p>
         </div>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="reflected-payload-safety.html">API Reflected Payload Safety and Error Responses</a></li>
+            <li><a class="case-link" href="cors-policy-check.html">API CORS Policy Checks with Rentgen</a></li>
+          </ul>
+        </nav>
       </article>
     </main>
 

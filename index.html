@@ -48,17 +48,42 @@
     />
 
     <link rel="stylesheet" href="styles.css" />
+      <meta property="og:site_name" content="Rentgen" />
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Rentgen",
-        "url": "https://rentgen.io/",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "macOS, Windows, Linux",
-        "description": "Generate API tests from one cURL, compare behavior across environments, and check LLM replies against your expectations. Runs locally. No account required.",
-        "downloadUrl": "https://rentgen.io/#downloads"
-      }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://rentgen.io/#website",
+      "url": "https://rentgen.io/",
+      "name": "Rentgen",
+      "inLanguage": "en"
+    },
+    {
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://rentgen.io/#website",
+          "url": "https://rentgen.io/",
+          "name": "Rentgen",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Rentgen",
+          "url": "https://rentgen.io/",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "macOS, Windows, Linux",
+          "description": "Generate API tests from one cURL, compare behavior across environments, and check LLM replies against your expectations. Runs locally. No account required.",
+          "downloadUrl": "https://rentgen.io/#downloads",
+          "@id": "https://rentgen.io/#software"
+        }
+      ],
+      "@id": "https://rentgen.io/#software"
+    }
+  ]
+}
     </script>
   </head>
 
@@ -69,7 +94,7 @@
           <img
             src="assets/rentgen-logo.png"
             alt="Rentgen logo"
-            class="brand-logo"
+            class="brand-logo" decoding="async"
           />
           <span class="brand-name">Rentgen</span>
         </a>
@@ -146,7 +171,7 @@
               >
                 <img
                   src="assets/rentgen-demo.gif"
-                  alt="Rentgen generating and running API tests from one cURL request"
+                  alt="Rentgen generating and running API tests from one cURL request" decoding="async"
                 />
                 <span class="preview-play">▶ Watch demo</span>
               </button>
@@ -303,7 +328,7 @@
                 <img
                   src="assets/rentgen-regression-demo.gif"
                   alt="Rentgen comparing baseline and staging test results"
-                  loading="lazy"
+                  loading="lazy" decoding="async"
                 />
                 <span class="preview-play">▶ Watch demo</span>
               </button>
@@ -351,7 +376,7 @@
                 <img
                   src="assets/rentgen-llm-pre-evaluation-demo.gif"
                   alt="Rentgen checking an LLM reply against required and excluded phrases"
-                  loading="lazy"
+                  loading="lazy" decoding="async"
                 />
                 <span class="preview-play">▶ Watch demo</span>
               </button>

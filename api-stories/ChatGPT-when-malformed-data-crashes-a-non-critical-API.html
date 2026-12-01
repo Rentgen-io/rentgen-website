@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/ChatGPT-when-malformed-data-crashes-a-non-critical-API.html#article",
+  "url": "https://rentgen.io/api-stories/ChatGPT-when-malformed-data-crashes-a-non-critical-API.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/ChatGPT-when-malformed-data-crashes-a-non-critical-API.html",
+  "headline": "ChatGPT — when malformed data crashes a “non-critical” API",
+  "description": "Explore a Rentgen investigation of a ChatGPT backend endpoint: malformed input, observed server errors, and the scope of the findings.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/chatGpt-rentgen-test-flow.gif",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -106,7 +134,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/chatGpt-rentgen-test-flow.gif" alt="Copy cURL from browser DevTools, paste into Rentgen, run tests" />
+          <img width="100%" src="../assets/api-stories/chatGpt-rentgen-test-flow.gif" alt="Copy cURL from browser DevTools, paste into Rentgen, run tests" decoding="async" loading="lazy" />
           <figcaption>Copy the real cURL from DevTools → paste into Rentgen → run. No guessing, no setup.</figcaption>
         </figure>
 
@@ -132,14 +160,14 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/chatGPT-500-system-error.png" alt="500 System Error" />
+          <img width="100%" src="../assets/api-stories/chatGPT-500-system-error.png" alt="500 System Error" decoding="async" loading="lazy" />
           <figcaption>500 System Error</figcaption>
         </figure>
 
         <pre>
           <code>
             "Tên Việt Nam Họ",
-            "Lithuanian ąčęėįšųūž", 
+            "Lithuanian ąčęėįšųūž",
             Danish ÆØÅëáçóáéíâ"
           </code>
         </pre>
@@ -198,7 +226,15 @@
           That is the entire point of <strong>Automation Before Automation</strong>.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="amazon-profile-update-api-testing-case-study.html">Amazon API Case Study: Status Codes and Payload Handling</a></li>
+            <li><a class="case-link" href="jira-api-testing-with-rentgen.html">Jira API Case Study: Validation and HTTP Behavior</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/jira-api-testing-with-rentgen.html#article",
+  "url": "https://rentgen.io/api-stories/jira-api-testing-with-rentgen.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/jira-api-testing-with-rentgen.html",
+  "headline": "What a Real Jira API Request Reveals Under Rentgen Testing",
+  "description": "Explore a real Jira issue-creation request tested with Rentgen for input validation, HTTP method handling, routing behavior, and performance.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/rentgen-Atlassian-security-test-results.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -93,7 +121,7 @@
 
     <h2>First impression: the basics are solid</h2>
       <figure>
-        <img width=100%  src="../assets/api-stories/rentgen-Atlassian-security-test-results.jpg" alt="Jira API request used as input for Rentgen" />
+        <img width=100%  src="../assets/api-stories/rentgen-Atlassian-security-test-results.jpg" alt="Jira API request used as input for Rentgen" decoding="async" loading="lazy" />
         <figcaption>Rentgen Security Tests</figcaption>
     </figure>
     <p>
@@ -161,7 +189,7 @@
 
     <h2>Performance</h2>
     <figure>
-        <img width=100%  src="../assets/api-stories/attlasian-performance-rentgen-test.jpg" alt="Jira API request used as input for Rentgen" />
+        <img width=100%  src="../assets/api-stories/attlasian-performance-rentgen-test.jpg" alt="Jira API request used as input for Rentgen" decoding="async" loading="lazy" />
         <figcaption>Rentgen Performance Insights</figcaption>
     </figure>
     <p>
@@ -182,7 +210,7 @@
       Rentgen flags it as manual verification needed.
     </p>
     <figure>
-        <img width=100%  src="../assets/api-stories/rentgen-data-driven-trimming-tests.jpg" alt="Jira API request used as input for Rentgen" />
+        <img width=100%  src="../assets/api-stories/rentgen-data-driven-trimming-tests.jpg" alt="Jira API request used as input for Rentgen" decoding="async" loading="lazy" />
         <figcaption>Rentgen Trimm Test</figcaption>
     </figure>
 
@@ -196,7 +224,7 @@
       Result: informational. So I checked the UI. And yes — the value is not trimmed.
     </p>
      <figure>
-        <img width=100%  src="../assets/api-stories/attlasian-not-trimmed-value.jpg" alt="Jira API request used as input for Rentgen" />
+        <img width=100%  src="../assets/api-stories/attlasian-not-trimmed-value.jpg" alt="Jira API request used as input for Rentgen" decoding="async" loading="lazy" />
         <figcaption>Rentgen Trimm Test</figcaption>
     </figure>
 
@@ -244,7 +272,15 @@
       Coffee well spent.
     </p>
   </div>
-</article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="protonpass-api-under-rentgen.html">Proton Pass API Case Study: Protocol and Payload Checks</a></li>
+            <li><a class="case-link" href="ChatGPT-when-malformed-data-crashes-a-non-critical-API.html">ChatGPT API Case Study: Malformed Input and Server Errors</a></li>
+          </ul>
+        </nav>
+      </article>
 
 
   </main>

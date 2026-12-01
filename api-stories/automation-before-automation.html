@@ -28,13 +28,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/automation-before-automation.html#article",
+  "url": "https://rentgen.io/api-stories/automation-before-automation.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/automation-before-automation.html",
+  "headline": "Automation Before Automation (ABA) — the missing layer between exploration and test automation",
+  "description": "Explore the gap between a successful manual API request and a regression suite, and how Rentgen generates early checks from a single cURL.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/og-image.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -252,11 +280,16 @@
         </p>
 
       </div>
-  </article>
-</main>
 
-    </article>
-  </main>
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="regression-out-of-the-box.html">API Regression Comparison Across Environments</a></li>
+            <li><a class="case-link" href="rentgen-not-a-postman-replacement.html">Rentgen and Postman: Where Generated API Checks Fit</a></li>
+          </ul>
+        </nav>
+      </article>
+</main>
 
   <footer class="site-footer">
     <div class="container footer-inner">

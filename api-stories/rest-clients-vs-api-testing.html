@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/rest-clients-vs-api-testing.html#article",
+  "url": "https://rentgen.io/api-stories/rest-clients-vs-api-testing.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/rest-clients-vs-api-testing.html",
+  "headline": "REST Clients vs API Testing",
+  "description": "Understand the difference between sending a successful API request in a REST client and testing how an endpoint handles unexpected input.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/og-image.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -199,7 +227,15 @@
           before you even start formal testing.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="automation-before-automation.html">Automation Before Automation: Early API Behavior Checks</a></li>
+            <li><a class="case-link" href="regression-out-of-the-box.html">API Regression Comparison Across Environments</a></li>
+          </ul>
+        </nav>
+      </article>
 
 
   </main>

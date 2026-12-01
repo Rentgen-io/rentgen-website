@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/reflected-payload-safety.html#article",
+  "url": "https://rentgen.io/api-stories/reflected-payload-safety.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/reflected-payload-safety.html",
+  "headline": "Reflected Payload Safety — when your API turns an error into an XSS delivery service",
+  "description": "Learn how Rentgen checks reflected input in API responses and why encoding, content types, and error handling matter when assessing XSS risk.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/reflected-payload-safety.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -95,7 +123,7 @@
         </ul>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/reflected-payload-safety.png" alt="Reflected Payload Safety check in Rentgen" />
+          <img width="100%" src="../assets/api-stories/reflected-payload-safety.png" alt="Reflected Payload Safety check in Rentgen" decoding="async" loading="lazy" />
           <figcaption>Rentgen rejects script-like payloads and verifies the API doesn’t echo them back in error responses</figcaption>
         </figure>
 
@@ -122,7 +150,7 @@
         <p>
           OWASP’s XSS guidance boils it down to a boring truth:
           untrusted data must be treated as untrusted — and you prevent execution through proper output encoding and safe handling.
-          Echoing attacker input back is the opposite direction. 
+          Echoing attacker input back is the opposite direction.
         </p>
 
         <h2>The real-world “how this bites you” scenarios</h2>
@@ -228,7 +256,15 @@
           Let the attacker shout into the void — not into your UI.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="cors-policy-check.html">API CORS Policy Checks with Rentgen</a></li>
+            <li><a class="case-link" href="cache-control-for-private-api.html">Cache-Control Testing for Private APIs</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

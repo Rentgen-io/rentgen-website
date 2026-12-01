@@ -26,13 +26,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/trimming-test.html#article",
+  "url": "https://rentgen.io/api-stories/trimming-test.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/trimming-test.html",
+  "headline": "Trimming Test — when one invisible space creates two “unique” records",
+  "description": "See how leading and trailing spaces affect API validation and uniqueness checks, and how Rentgen generates whitespace input variations.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/trimming-test.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -85,7 +113,7 @@
           <h2>What was tested</h2>
 
           <figure>
-            <img width="100%" src="../assets/api-stories/trimming-test.png" alt="Trimming test in Rentgen" />
+            <img width="100%" src="../assets/api-stories/trimming-test.png" alt="Trimming test in Rentgen" decoding="async" loading="lazy" />
             <figcaption>Trimming test in Rentgen</figcaption>
           </figure>
 
@@ -216,6 +244,14 @@
             But never leave it undefined.
           </p>
         </div>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="boundary-value-analysis.html">API Boundary Value Analysis with Rentgen</a></li>
+            <li><a class="case-link" href="missing-authorization-handling.html">API Missing Authorization Checks: 401 vs 403</a></li>
+          </ul>
+        </nav>
       </article>
     </main>
 

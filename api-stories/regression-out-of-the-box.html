@@ -2,16 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>
-      Regression Out of the Box: Finding API Bugs with Zero Tests – Rentgen
-    </title>
+    <title>API Regression Comparison Across Environments – Rentgen</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta
-      name="description"
-      content="Compare API behavior across environments from one working cURL request. Rentgen filters expected differences and highlights potential regressions without a predefined test suite."
-    />
+    <meta name="description" content="Compare API behavior across environments from one cURL request. Rentgen filters expected differences and highlights potential regressions without a test suite." />
     <link
       rel="canonical"
       href="https://rentgen.io/api-stories/regression-out-of-the-box.html"
@@ -23,14 +18,8 @@
     <link rel="apple-touch-icon" href="../assets/rentgen-logo.png" />
 
     <!-- Open Graph / Social -->
-    <meta
-      property="og:title"
-      content="Regression Out of the Box: Finding API Bugs with Zero Tests – Rentgen"
-    />
-    <meta
-      property="og:description"
-      content="Compare API behavior across environments from one working cURL request. Rentgen filters expected differences and highlights potential regressions without a predefined test suite."
-    />
+    <meta property="og:title" content="API Regression Comparison Across Environments – Rentgen" />
+    <meta property="og:description" content="Compare API behavior across environments from one cURL request. Rentgen filters expected differences and highlights potential regressions without a test suite." />
     <meta
       property="og:image"
       content="https://rentgen.io/assets/og-image.png"
@@ -42,20 +31,42 @@
     <meta property="og:type" content="article" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Regression Out of the Box: Finding API Bugs with Zero Tests – Rentgen"
-    />
-    <meta
-      name="twitter:description"
-      content="Compare API behavior across environments from one working cURL request. Rentgen filters expected differences and highlights potential regressions without a predefined test suite."
-    />
+    <meta name="twitter:title" content="API Regression Comparison Across Environments – Rentgen" />
+    <meta name="twitter:description" content="Compare API behavior across environments from one cURL request. Rentgen filters expected differences and highlights potential regressions without a test suite." />
     <meta
       name="twitter:image"
       content="https://rentgen.io/assets/og-image.png"
     />
 
     <link rel="stylesheet" href="../styles.css" />
+      <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/regression-out-of-the-box.html#article",
+  "url": "https://rentgen.io/api-stories/regression-out-of-the-box.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/regression-out-of-the-box.html",
+  "headline": "Regression out of the box: finding API bugs when you have zero tests",
+  "description": "Compare API behavior across environments from one cURL request. Rentgen filters expected differences and highlights potential regressions without a test suite.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/Importing and sending the working cURL request.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
   </head>
 
   <body>
@@ -65,7 +76,7 @@
           <img
             src="../assets/rentgen-logo.png"
             class="brand-logo"
-            alt="Rentgen logo"
+            alt="Rentgen logo" decoding="async"
           />
           <span class="brand-name">Rentgen</span>
         </a>
@@ -140,7 +151,7 @@
             <img
               width="100%"
               src="../assets/api-stories/Importing and sending the working cURL request.jpg"
-              alt="Working cURL request imported and sent in Rentgen"
+              alt="Working cURL request imported and sent in Rentgen" decoding="async" loading="lazy"
             />
             <figcaption>
               Importing and sending the working cURL request.
@@ -160,7 +171,7 @@
             <img
               width="100%"
               src="../assets/api-stories/Field mapping before Generate and Run.jpg"
-              alt="Mapping API fields before generating and running tests"
+              alt="Mapping API fields before generating and running tests" decoding="async" loading="lazy"
             />
             <figcaption>Field mapping before Generate and Run.</figcaption>
           </figure>
@@ -186,7 +197,7 @@
             <img
               width="100%"
               src="../assets/api-stories/Switching from PROD to TEST with a baseline selected.jpg"
-              alt="Switching from PROD to TEST with the baseline run selected"
+              alt="Switching from PROD to TEST with the baseline run selected" decoding="async" loading="lazy"
             />
             <figcaption>
               Switching from PROD to TEST with a baseline selected
@@ -225,7 +236,7 @@
             <img
               width="100%"
               src="../assets/api-stories/A clean green comparison result.jpg"
-              alt="Rentgen comparison showing no relevant drift between runs"
+              alt="Rentgen comparison showing no relevant drift between runs" decoding="async" loading="lazy"
             />
             <figcaption>A clean green comparison result</figcaption>
           </figure>
@@ -244,7 +255,7 @@
             <img
               width="100%"
               src="../assets/api-stories/Comparison highlighting a potential regression.jpg"
-              alt="Rentgen comparison highlighting a potential API regression"
+              alt="Rentgen comparison highlighting a potential API regression" decoding="async" loading="lazy"
             />
             <figcaption>
               Comparison highlighting a potential regression
@@ -298,6 +309,14 @@
             environments while your written test count is still zero.
           </p>
         </div>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="rentgen-not-a-postman-replacement.html">Rentgen and Postman: Where Generated API Checks Fit</a></li>
+            <li><a class="case-link" href="rest-clients-vs-api-testing.html">REST Clients vs API Testing: Requests and Coverage</a></li>
+          </ul>
+        </nav>
       </article>
     </main>
 

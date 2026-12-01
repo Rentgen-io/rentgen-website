@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/uppercase-domain-handling.html#article",
+  "url": "https://rentgen.io/api-stories/uppercase-domain-handling.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/uppercase-domain-handling.html",
+  "headline": "Uppercase Domain Handling — when your API breaks because someone typed “LOCALHOST”",
+  "description": "See how Rentgen tests hostnames with uppercase letters and investigates unexpected differences in API routing or response behavior.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/uppercase-domain-test.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -85,7 +113,7 @@
         </ul>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/uppercase-domain-test.png" alt="Uppercase Domain Test in Rentgen" />
+          <img width="100%" src="../assets/api-stories/uppercase-domain-test.png" alt="Uppercase Domain Test in Rentgen" decoding="async" loading="lazy" />
           <figcaption>Rentgen mutates the host casing and checks whether the API stays stable</figcaption>
         </figure>
 
@@ -191,7 +219,15 @@
           Your API shouldn’t behave differently because someone used Caps Lock.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="uppercase-path-handling.html">API Uppercase Path Handling and Route Consistency</a></li>
+            <li><a class="case-link" href="404-not-found-handling.html">API 404 Not Found Handling</a></li>
+          </ul>
+        </nav>
+      </article>
 
 
   </main>

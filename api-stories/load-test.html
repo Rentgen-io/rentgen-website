@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/load-test.html#article",
+  "url": "https://rentgen.io/api-stories/load-test.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/load-test.html",
+  "headline": "Built-in Load Test — when a little concurrency already bends your API",
+  "description": "Explore Rentgen’s built-in concurrency checks, observed response behavior under modest load, and the limits of this lightweight performance test.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/load-test.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -100,9 +128,9 @@
         </p>
 
         <h2>What was tested</h2>
-                
+
         <figure>
-          <img width="100%" src="../assets/api-stories/load-test.png" alt="Build in load test" />
+          <img width="100%" src="../assets/api-stories/load-test.png" alt="Build in load test" decoding="async" loading="lazy" />
           <figcaption>Build in load test</figcaption>
         </figure>
 
@@ -267,7 +295,15 @@
           It’s engineering.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="performance-insights-median-response-time.html">API Performance Insights: Median Response Time</a></li>
+            <li><a class="case-link" href="network-share-calculation.html">API Network Latency vs Server Response Time</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

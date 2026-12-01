@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/response-size-check.html#article",
+  "url": "https://rentgen.io/api-stories/response-size-check.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/response-size-check.html",
+  "headline": "Response Size Check — when your API quietly starts returning garbage",
+  "description": "Explore how Rentgen checks API response sizes and why unexpectedly large responses can reveal payload growth, error pages, or unnecessary data.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/ping-latency.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -84,7 +112,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/ping-latency.png" alt="Response Size Check detecting oversized JSON payload" />
+          <img width="100%" src="../assets/api-stories/ping-latency.png" alt="Response Size Check detecting oversized JSON payload" decoding="async" loading="lazy" />
           <figcaption>Rentgen detects excessive response sizes during normal API execution</figcaption>
         </figure>
 
@@ -191,7 +219,15 @@
           Catching them early saves performance, money, and future arguments.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="large-payload-handling.html">API Large Payload Testing and Response Handling</a></li>
+            <li><a class="case-link" href="trimming-test.html">API Whitespace Trimming Tests with Rentgen</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

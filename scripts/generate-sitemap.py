@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Regenerate the sitemap from indexable HTML pages' canonical URLs."""
+import argparse
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -24,6 +25,9 @@ class Metadata(HTMLParser):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='Fail if the committed sitemap is stale')
+    args = parser.parse_args()
     urls = set()
     for page in sorted(ROOT.rglob('*.html')):
         if any(part.startswith('.') for part in page.relative_to(ROOT).parts):
@@ -52,8 +56,15 @@ def main():
         entry = ET.SubElement(sitemap, f'{{{NAMESPACE}}}url')
         ET.SubElement(entry, f'{{{NAMESPACE}}}loc').text = url
     ET.indent(sitemap, space='  ')
-    ET.ElementTree(sitemap).write(ROOT / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
-    print(f'Generated sitemap.xml with {len(urls)} canonical URLs.')
+    content = ET.tostring(sitemap, encoding='utf-8', xml_declaration=True)
+    destination = ROOT / 'sitemap.xml'
+    if args.check:
+        if not destination.exists() or destination.read_bytes() != content:
+            raise SystemExit('Sitemap is stale. Run: python3 scripts/generate-sitemap.py')
+        print(f'Sitemap is current: {len(urls)} canonical URLs.')
+    else:
+        destination.write_bytes(content)
+        print(f'Generated sitemap.xml with {len(urls)} canonical URLs.')
 
 
 if __name__ == '__main__':

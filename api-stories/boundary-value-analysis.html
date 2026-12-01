@@ -26,13 +26,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/boundary-value-analysis.html#article",
+  "url": "https://rentgen.io/api-stories/boundary-value-analysis.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/boundary-value-analysis.html",
+  "headline": "Boundary Value Analysis — the test technique everyone knows, and still forgets",
+  "description": "Learn how Rentgen generates boundary value tests from configured limits, including just-below, at-limit, and just-above cases for API inputs.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/boundary-value-analysis.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -79,7 +107,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/boundary-value-analysis.png" alt="Cache-Control for Private API in Rentgen" />
+          <img width="100%" src="../assets/api-stories/boundary-value-analysis.png" alt="Cache-Control for Private API in Rentgen" decoding="async" loading="lazy" />
           <figcaption>Rentgen do boundary testing out of the box</figcaption>
         </figure>
 
@@ -218,7 +246,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/boundary-value-analysis.png" alt="Boundary Value Analysis results table showing expected 2xx within range and expected 4xx outside range" />
+          <img width="100%" src="../assets/api-stories/boundary-value-analysis.png" alt="Boundary Value Analysis results table showing expected 2xx within range and expected 4xx outside range" decoding="async" loading="lazy" />
           <figcaption>Boundary Value Analysis (data-driven) — inside values pass, outside values must fail</figcaption>
         </figure>
 
@@ -315,7 +343,15 @@
           Because “everyone knows BVA” is not the same thing as actually running it.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="missing-authorization-handling.html">API Missing Authorization Checks: 401 vs 403</a></li>
+            <li><a class="case-link" href="array-list-without-pagination.html">API Pagination Testing: Unbounded Array Responses</a></li>
+          </ul>
+        </nav>
+      </article>
   </main>
 
   <footer class="site-footer">

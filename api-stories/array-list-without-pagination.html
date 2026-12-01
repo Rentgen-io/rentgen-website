@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/array-list-without-pagination.html#article",
+  "url": "https://rentgen.io/api-stories/array-list-without-pagination.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/array-list-without-pagination.html",
+  "headline": "Array List Without Pagination — when “it won’t be that many records” becomes a future outage",
+  "description": "Learn how Rentgen flags array responses without visible pagination signals and why unbounded lists deserve review as API data grows.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/array-list-without-pagination.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -89,7 +117,7 @@
         </ul>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/array-list-without-pagination.png" alt="Array List Without Pagination warning indicating missing limit or pagination query parameters" />
+          <img width="100%" src="../assets/api-stories/array-list-without-pagination.png" alt="Array List Without Pagination warning indicating missing limit or pagination query parameters" decoding="async" loading="lazy" />
           <figcaption>Rentgen flags collection endpoints that return arrays without pagination or limits</figcaption>
         </figure>
 
@@ -171,7 +199,15 @@
           If you see this warning, treat it as a chance to fix a cheap problem before it becomes an expensive one.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="response-size-check.html">API Response Size Checks with Rentgen</a></li>
+            <li><a class="case-link" href="large-payload-handling.html">API Large Payload Testing and Response Handling</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

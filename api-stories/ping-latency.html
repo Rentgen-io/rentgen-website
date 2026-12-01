@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/ping-latency.html#article",
+  "url": "https://rentgen.io/api-stories/ping-latency.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/ping-latency.html",
+  "headline": "Ping Latency — when your performance numbers are meaningless",
+  "description": "See how Rentgen measures baseline latency and why network delay matters when interpreting API response times and performance findings.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/ping-latency.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -101,7 +129,7 @@
         </ul>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/ping-latency.png" alt="Ping Latency check showing high ping and failed status" />
+          <img width="100%" src="../assets/api-stories/ping-latency.png" alt="Ping Latency check showing high ping and failed status" decoding="async" loading="lazy" />
           <figcaption>Ping Latency is shown next to Performance Insights to separate API slowness from network slowness</figcaption>
         </figure>
 
@@ -179,7 +207,15 @@
           Fix the baseline first. Then measure the API.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="load-test.html">Built-in API Load Checks with Rentgen</a></li>
+            <li><a class="case-link" href="performance-insights-median-response-time.html">API Performance Insights: Median Response Time</a></li>
+          </ul>
+        </nav>
+      </article>
 
 
   </main>

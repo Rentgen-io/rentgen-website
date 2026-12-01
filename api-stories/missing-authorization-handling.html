@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/missing-authorization-handling.html#article",
+  "url": "https://rentgen.io/api-stories/missing-authorization-handling.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/missing-authorization-handling.html",
+  "headline": "Missing Authorization Handling — why 401 is the difference between clarity and chaos",
+  "description": "See how Rentgen tests a request without authorization and why distinguishing 401 from 403 helps developers diagnose authentication failures.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/missing-authorization-401.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -80,7 +108,7 @@
         </p>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/missing-authorization-401.png" alt="Missing Authorization Cookie Token test in Rentgen" />
+          <img width="100%" src="../assets/api-stories/missing-authorization-401.png" alt="Missing Authorization Cookie Token test in Rentgen" decoding="async" loading="lazy" />
           <figcaption>Rentgen removes auth and expects a clear 401 response</figcaption>
         </figure>
 
@@ -222,7 +250,15 @@
           Just a clear signal that saves time.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="array-list-without-pagination.html">API Pagination Testing: Unbounded Array Responses</a></li>
+            <li><a class="case-link" href="response-size-check.html">API Response Size Checks with Rentgen</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 

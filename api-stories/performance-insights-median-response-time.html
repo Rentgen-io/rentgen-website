@@ -25,13 +25,41 @@
   <meta name="twitter:image" content="https://rentgen.io/assets/og-image.png" />
 
   <link rel="stylesheet" href="../styles.css" />
-</head>
+    <meta property="og:site_name" content="Rentgen" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://rentgen.io/api-stories/performance-insights-median-response-time.html#article",
+  "url": "https://rentgen.io/api-stories/performance-insights-median-response-time.html",
+  "mainEntityOfPage": "https://rentgen.io/api-stories/performance-insights-median-response-time.html",
+  "headline": "Performance Insights — when median response time quietly tells the truth",
+  "description": "Learn how Rentgen uses median API response time to reveal typical behavior and why timing measurements need context even without a load test.",
+  "inLanguage": "en",
+  "image": "https://rentgen.io/assets/api-stories/performance-insights-median-response-time.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rentgen",
+    "url": "https://rentgen.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://rentgen.io/assets/rentgen-logo.png"
+    }
+  }
+}
+    </script>
+  </head>
 
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://rentgen.io/#top" class="brand">
-        <img src="../assets/rentgen-logo.png" class="brand-logo" />
+        <img src="../assets/rentgen-logo.png" class="brand-logo" alt="Rentgen logo" decoding="async" />
         <span class="brand-name">Rentgen</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle navigation">
@@ -80,7 +108,7 @@
         <h2>What this test is — and what it is not</h2>
 
         <figure>
-          <img width="100%" src="../assets/api-stories/performance-insights-median-response-time.png" alt="OPTIONS Method Handling in Rentgen" />
+          <img width="100%" src="../assets/api-stories/performance-insights-median-response-time.png" alt="OPTIONS Method Handling in Rentgen" decoding="async" loading="lazy" />
           <figcaption>Rentgen tells you what a “typical” request actually experiences</figcaption>
         </figure>
 
@@ -285,7 +313,15 @@
           you might not want to hear yet.
         </p>
       </div>
-    </article>
+
+        <nav aria-label="Related API testing guides">
+          <p><strong>Related API testing guides</strong></p>
+          <ul>
+            <li><a class="case-link" href="network-share-calculation.html">API Network Latency vs Server Response Time</a></li>
+            <li><a class="case-link" href="ping-latency.html">API Ping Latency: Context for Performance Results</a></li>
+          </ul>
+        </nav>
+      </article>
 
   </main>
 
