@@ -1349,3 +1349,29 @@ body {
   .placement-steps { grid-template-columns: minmax(0, 1fr); }
   .placement-steps .flow-step { grid-template-columns: 34px minmax(0, 1fr); }
 }
+
+/* Further reading after the homepage case studies */
+.book-section { border-top: 1px solid var(--border-subtle); }
+.book-promo {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+.book-cover { display: block; width: 100%; max-width: 180px; }
+.book-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: var(--shadow-soft);
+}
+.book-cover:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+.book-copy { max-width: 650px; }
+.book-copy .eyebrow { margin-top: 0; }
+.book-copy h2 { margin: 0 0 0.5rem; font-size: clamp(1.6rem, 3vw, 2rem); line-height: 1.25; }
+.book-copy p { color: var(--fg-muted); line-height: 1.7; }
+.book-copy .book-subtitle { margin-top: 0; color: var(--fg); }
+@media (max-width: 600px) {
+  .book-promo { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .book-cover { max-width: 150px; }
+}
