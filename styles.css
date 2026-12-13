@@ -1323,7 +1323,8 @@ body {
   font: inherit;
   cursor: pointer;
 }
-.workflow-preview img { display: block; width: 100%; height: auto; }
+.workflow-preview img,
+.workflow-preview video { display: block; width: 100%; height: auto; }
 .preview-play { display: block; padding: 0.8rem 1rem; background: rgba(2, 6, 23, 0.9); font-size: 0.9rem; }
 .workflow-preview:hover .preview-play { color: var(--accent); }
 .workflow-preview:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
